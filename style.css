@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    margin: auto;
+    width: 80%;
+}
+.nav-bar{
+    padding: 10px;
+    margin-bottom: 100px;
+}
+.logo{
+    float: left;
+}
+.links{
+    float: right;
+    list-style-type: none;
+}
+.clr{
+    clear: both;
+}
+li{
+    display: inline-block;
+}
+a{
+    text-decoration: none;
+    color: rgb(15, 95, 32);
+    padding: 0px 5px;
+}
+.text{
+    color: rgb(0, 58, 0);
+    font-size: 20px;
+    font-weight: 900;
+}
+.symple{
+    color: green;
+}
+    /* hero-sesion  */
+
+.hero-text{
+    font-family: "Libertinus Serif", serif;
+    float: left;
+}
+
+.hero-text .text{
+    font-size: 12px;
+    color: rgb(66, 94, 66);
+}
+
+.hero-text h1{
+    font-size: 50px;
+    color: rgb(20, 50, 40);
+}
+
+.hero-text h1 span{
+    color: rgb(44, 120, 92);
+}
+
+.hero-text p{
+    font-size: 15px;
+    color: rgb(135, 136, 137);
+    padding: 10px 0px;
+}
+
+.hero-text button{
+    background-color: rgb(22, 84, 22);
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.cards{
+    float: right;
+    border: 1px white solid;
+    background-color: rgb(26, 66, 26);
+    padding: 20px;
+    border-radius: 15px;
+    transform: rotate(2deg);
+    box-shadow: 20px 20px  rgb(166, 255, 162);
+    color: white;
+    width: 40%;
+    height: 220px;
+}
+
+.dots{
+    width: 200px;
+    height: 20px;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.dot-red , .dot-yellow , .dot-green{
+    width: 10px;
+    height: 10px;
+    background-color: red;
+    border-radius: 25px;
+    margin: 3px;
+}
+.dot-yellow{
+    background-color: yellow;
+}
+.dot-green{
+    background-color: green;
+}  
+
+.card-text{
+    text-align: start;
+    padding: 5px 0px;
+    margin-bottom: 7px;
+}
+.tag{
+    color: rgb(2, 168, 2);
+}
+
+
+.note{
+    color: rgb(138, 139, 140);
+    border-top: 1px  rgb(138, 139, 140) solid;
+    padding-top: 10px;
+}
